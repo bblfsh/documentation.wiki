@@ -8,6 +8,10 @@ Implement a driver for one of the languages that are not yet supported (not in t
 
 An implementation might be either a native driver that generates an AST (LUA, Rust, Closure), the annotation code for an existing native driver (TypeScript) or a combination on both.
 
+## AST-to-code
+
+As of now, Babelfish only supports parsing files (code-to-AST), but it does not support "rendering" the native AST back to source code. Although this problem of converting a Universal AST to source code is hard in general, the conversion of a native AST to the source code for individual drivers is not.
+
 ## Unprivileged bblfshd
 
 Right now the main process of parsing server runs under `root` user on Linux.
