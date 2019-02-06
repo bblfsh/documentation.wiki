@@ -8,7 +8,7 @@ Implement a driver for one of the languages that are not yet supported (not in t
 
 An implementation might be either a native driver that generates an AST (LUA, Rust, Closure), the annotation code for an existing native driver (TypeScript) or a combination on both.
 
-## Rootless bblfshd
+## Unprivileged bblfshd
 
 Right now the main process of parsing server runs under `root` user on Linux.
 This is mostly due to the fact that `bblfshd` is always using a https://github.com/opencontainers/runc underneath. 
